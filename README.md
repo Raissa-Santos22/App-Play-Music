@@ -1,0 +1,26 @@
+# 🎵 Aplicativo de Música (Android)
+
+Aplicativo Android desenvolvido em Java usando Android Studio.
+Permite reproduzir músicas com os botões **Play**, **Pause** e **Stop**.
+
+## 🚀 Funcionalidades
+- ▶️ Play
+- ⏸ Pause
+- ⏹ Stop
+
+## 🛠 Tecnologias
+- Java
+- Android Studio
+- XML (layouts)
+- 
+## 📚 Aprendizados
+- Desenvolvimento Android básico
+- Manipulação de eventos e botões
+- Ciclo de vida de Activity
+- Estrutura de projeto Android
+
+## ▶️ Como executar
+1. Clone o repositório
+2. Abra o projeto no Android Studio
+3. Conecte um dispositivo ou emulador
+4. Execute o app
