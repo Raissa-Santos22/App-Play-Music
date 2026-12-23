@@ -15,13 +15,6 @@ Permite reproduzir músicas com os botões **Play**, **Pause** e **Stop**.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="65" height="65" alt="Android Studio"/>
 </p>
 
-<p align="center">
-  <strong>Java</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <strong>Android Studio</strong>
-</p>
-<br><br>
-
 ----
 ## 📚 Aprendizados
 - Desenvolvimento Android básico
