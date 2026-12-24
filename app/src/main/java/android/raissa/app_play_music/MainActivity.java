@@ -1,11 +1,13 @@
-package android.raissa.etimpamplaymusicraissa;
+package android.raissa.app_play_music;
+
 
 import android.media.MediaPlayer;
 import android.os.Bundle;
-import android.raissa.etimpamplaymusicraissa.databinding.ActivityMainBinding;
+import android.raissa.app_play_music.R;
+import android.raissa.app_play_music.databinding.ActivityMainBinding;
+import android.raissa.app_play_music.MainActivity.*;
 import android.view.View;
 import android.widget.ImageView;
-
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -15,14 +17,14 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
     ImageView play, stop, pause;
 
-   // private ActivityMainBinding binding;
+    private ActivityMainBinding binding;
 
     private MediaPlayer mediaPlayer;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-       // binding = ActivityMainBinding.inflate(getLayoutInflater());
+       binding = ActivityMainBinding.inflate(getLayoutInflater());
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
 

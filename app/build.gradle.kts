@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "android.raissa.etimpamplaymusicraissa"
+    namespace = "android.raissa.app_play_music"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "android.raissa.etimpamplaymusicraissa"
+        applicationId = "android.raissa.app_play_music"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

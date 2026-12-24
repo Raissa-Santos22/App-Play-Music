@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ETIM PAM Play Music Raissa"
+rootProject.name = "App Play Music"
 include(":app")
