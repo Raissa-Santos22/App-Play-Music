@@ -16,7 +16,7 @@ Permite reproduzir músicas com os botões **Play**, **Pause** e **Stop**.
 </p>
 
 -----
-**Demonstração :**
+## Demonstração :
 <p align="center">
   <img src="screenshots/tela_music.jpeg" height = "400">
 </p>
